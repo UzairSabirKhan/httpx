@@ -244,3 +244,7 @@ def is_ipv6_hostname(hostname: str) -> bool:
 
 def _is_truthy(value: str) -> bool:
     return value.strip().lower() in {"1", "true", "yes"}
+
+
+def _is_falsy(value: str) -> bool:
+    return value.strip().lower() in {"0", "false", "no"}
